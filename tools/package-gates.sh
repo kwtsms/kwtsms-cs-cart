@@ -676,6 +676,8 @@ for base in ('app/addons/kwtsms', 'design/backend/templates/addons/kwtsms', 'des
             txt = re.sub(r'\{\*.*?\*\}', '', txt, flags=re.S)
             txt = re.sub(r'<!--.*?-->', '', txt, flags=re.S)
             txt = re.sub(r'(?m)^\s*//.*$', '', txt)
+            # An upgrade step names the texts it deletes; a use of such a name anywhere else is still reported.
+            txt = re.sub(r'const REMOVED_LANGVARS = \[.*?\];', '', txt, flags=re.S)
             for m in re.finditer(r'''['"](kwtsms\.[A-Za-z0-9_.]*)(['"])''', txt):
                 k = m.group(1)
                 if k in nonlang or k.startswith('kwtsms.order_placed.'):
