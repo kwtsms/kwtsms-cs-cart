@@ -4,7 +4,8 @@
  * FILE:      app/addons/kwtsms/Tygh/Addons/Kwtsms/Upgrade/PostUpgrade144.php
  * AUTHOR:    kwtSMS
  * WHAT:      The content step of 1.4.4: a language variable whose stored value still equals the 1.4.3 text gets the new
- *            wording. It writes no setting, switch, template or version.
+ *            wording, and the texts 1.4.4 no longer ships are deleted. It writes no setting, switch, template or
+ *            version.
  * WHY:       An upgraded store keeps its stored texts. A new class, because the Upgrade Center request has the old
  *            kwtsms classes loaded.
  * USAGE:     PostUpgrade144::runReported() in upgrades/1.4.4/scripts/post.php; run() throws. Safe to repeat.
@@ -19,6 +20,9 @@ class PostUpgrade144
 {
     private const ADDON = 'kwtsms';
     private const VERSION = '1.4.4';
+
+    /** Texts 1.4.4 no longer ships: an upgraded store would keep them. */
+    public const REMOVED_LANGVARS = ['kwtsms.err.ERR005', 'kwtsms.err.ERR034', 'kwtsms.help.ip.p3'];
 
     /**
      * @return array<string,array<string,string>> name => lang => 1.4.3 text
@@ -41,7 +45,15 @@ class PostUpgrade144
             throw new \RuntimeException('the add-on files on disk are older than ' . self::VERSION);
         }
 
-        return PostRefresh::refreshUneditedValues((array) $scheme->getLanguageValues(false), self::shipped143());
+        $replaced = PostRefresh::refreshUneditedValues((array) $scheme->getLanguageValues(false), self::shipped143());
+
+        db_query('DELETE FROM ?:language_values WHERE name IN (?a)', self::REMOVED_LANGVARS);
+        db_query(
+            'DELETE FROM ?:original_values WHERE msgctxt IN (?a)',
+            array_map(static fn (string $name): string => 'Languages::' . $name, self::REMOVED_LANGVARS)
+        );
+
+        return $replaced;
     }
 
     /**
