@@ -3,8 +3,7 @@
 /*
  * FILE:      app/addons/kwtsms/Tygh/Addons/Kwtsms/Upgrade/Shipped143Terms.php
  * AUTHOR:    kwtSMS
- * WHAT:      The 1.4.3 text (EN and AR) of every language variable whose value 1.4.4 changed
- *            (name => lang => text).
+ * WHAT:      The 1.4.3 text (EN and AR) of every language variable whose value 1.4.4 changed, keyed name => lang => text.
  * WHY:       INSERT IGNORE keeps the stored value of an upgraded store. PostUpgrade144 gives this list to
  *            PostRefresh::refreshUneditedValues(): a text the merchant edited stays, an unedited one is replaced.
  * USAGE:     PostUpgrade144::run(); generated from git show v1.4.3:var/langs/{en,ar}/addons/kwtsms.po.
@@ -427,6 +426,11 @@ return [
             . "\u{627}\u{644} \u{641}\u{64a} kwtSMS\u{60c} \u{623}\u{648} \u{62a}\u{64f}\u{62d}\u{630}"
             . "\u{641} \u{62a}\u{644}\u{642}\u{627}\u{626}\u{64a}\u{627} \u{645}\u{631}\u{629} \u{641}"
             . "\u{64a} \u{627}\u{644}\u{634}\u{647}\u{631}.",
+    ],
+    'kwtsms.help.ip.title' => [
+        'en' => "IP restrictions and proxies",
+        'ar' => "\u{642}\u{64a}\u{648}\u{62f} \u{639}\u{646}\u{648}\u{627}\u{646} IP \u{648}\u{627}\u{644}"
+            . "\u{648}\u{633}\u{637}\u{627}\u{621}",
     ],
     'kwtsms.help.manual.p2' => [
         'en' => "The dialog counts characters, pages, and credits as you type. A message over 7 pages cannot "
