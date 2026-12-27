@@ -556,7 +556,7 @@ tested the release candidate on CS-Cart Multi-Vendor Plus 4.20.1 (Arabic and Eng
   number), transactional and promotional Sender IDs with their fees and about 5 working days, international sending and
   its fraud risk and daily limit (ERR035), setup step by step, the go-live checklist, SMS switches against the Notify
   boxes, placeholders, what an SMS costs (why one Arabic letter or a long brand name can double it), cron, test mode
-  and the credits it holds, IP restrictions and proxies (ERR024, ERR034), "message not received", what to send support,
+  and the credits it holds, IP restrictions (ERR024), "message not received", what to send support,
   and the kwtSMS links.
 - The Help page shows the exact crontab line of this store, built from its folder and its admin script name; the URL
   mode (POST only, the key in a header, a 504 from a 60-second proxy is not always a failure); and a warning when the
