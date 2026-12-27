@@ -24,7 +24,7 @@
  *            starting point. sha256 of that file at the tag:
  *            d0ae34ed6ce77f3837a406545ba06cab890454c495058d2b1dcb55f840d2373d
  *            Changes: texts moved to language variables (EN and AR), the code list follows
- *            PRD Appendix A (plus ERR034, ERR035, ERR036 and the LOCAL_* codes), codes the add-on never
+ *            PRD Appendix A (plus ERR035, ERR036 and the LOCAL_* codes), codes the add-on never
  *            receives (status and delivery-report endpoints) are not listed and take the generic text, and
  *            "action" sentences are merged into the one reason.
  */
@@ -35,9 +35,9 @@ class ApiErrors
 {
     /** Codes the gateway returns on the five endpoints this add-on calls (PRD Appendix A). */
     public const SERVER_CODES = [
-        'ERR001', 'ERR002', 'ERR003', 'ERR004', 'ERR005', 'ERR006', 'ERR007', 'ERR008', 'ERR009', 'ERR010',
+        'ERR001', 'ERR002', 'ERR003', 'ERR004', 'ERR006', 'ERR007', 'ERR008', 'ERR009', 'ERR010',
         'ERR011', 'ERR012', 'ERR013', 'ERR024', 'ERR025', 'ERR026', 'ERR027', 'ERR031', 'ERR032', 'ERR033',
-        'ERR034', 'ERR035', 'ERR036',
+        'ERR035', 'ERR036',
     ];
 
     /** Codes this add-on raises itself, with no gateway reply (code_source = local). */

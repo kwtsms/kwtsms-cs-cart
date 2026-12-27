@@ -321,10 +321,6 @@ msgctxt "Languages::kwtsms.err.ERR004"
 msgid "This kwtSMS account has no API access. Contact kwtSMS support to enable it."
 msgstr "This kwtSMS account has no API access. Contact kwtSMS support to enable it."
 
-msgctxt "Languages::kwtsms.err.ERR005"
-msgid "This kwtSMS account is blocked. Contact kwtSMS support."
-msgstr "This kwtSMS account is blocked. Contact kwtSMS support."
-
 msgctxt "Languages::kwtsms.err.ERR006"
 msgid "kwtSMS found no valid phone number in this request. Include the country code, for example 96550000000."
 msgstr "kwtSMS found no valid phone number in this request. Include the country code, for example 96550000000."
@@ -384,10 +380,6 @@ msgstr "kwtSMS rejected the message as spam. Change the wording."
 msgctxt "Languages::kwtsms.err.ERR033"
 msgid "kwtSMS has no active coverage for this account. Contact kwtSMS support."
 msgstr "kwtSMS has no active coverage for this account. Contact kwtSMS support."
-
-msgctxt "Languages::kwtsms.err.ERR034"
-msgid "kwtSMS blocked this request because the server's IP address looks like a proxy or VPN. Contact kwtSMS support."
-msgstr "kwtSMS blocked this request because the server's IP address looks like a proxy or VPN. Contact kwtSMS support."
 
 msgctxt "Languages::kwtsms.err.ERR035"
 msgid "The daily limit for international SMS is reached. Messages to international numbers fail until the limit resets."
@@ -3617,10 +3609,6 @@ msgstr "kwtSMS can accept API calls only from the IP addresses you list. If your
 msgctxt "Languages::kwtsms.help.ip.p2"
 msgid "Ask your host for the server's public outgoing IP, add it in the API settings of your kwtSMS account, then select Retry now on Settings."
 msgstr "Ask your host for the server's public outgoing IP, add it in the API settings of your kwtSMS account, then select Retry now on Settings."
-
-msgctxt "Languages::kwtsms.help.ip.p3"
-msgid "ERR034 means kwtSMS sees your server's address as a proxy or VPN. Ask your host for the server's public outgoing IP. If kwtSMS still blocks it, contact kwtSMS support with that address."
-msgstr "ERR034 means kwtSMS sees your server's address as a proxy or VPN. Ask your host for the server's public outgoing IP. If kwtSMS still blocks it, contact kwtSMS support with that address."
 
 msgctxt "Languages::kwtsms.help.missing.title"
 msgid "Message not received"

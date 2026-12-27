@@ -461,7 +461,6 @@ DEPENDS:   components/{navigation,help_page_link,help_ext_link}.tpl, help.less, 
                 <h4 class="subheader" id="kwtsms_help_ip_title">{__("kwtsms.help.ip.title")}</h4>
                 <p>{__("kwtsms.help.ip.p1")}</p>
                 <p>{__("kwtsms.help.ip.p2")} {include file="addons/kwtsms/views/kwtsms/components/help_page_link.tpl" mode="settings" pages=$h.pages}</p>
-                <p>{__("kwtsms.help.ip.p3")}</p>
             </section>
 
             {* ---- message not received --------------------------------------------------------------------------- *}

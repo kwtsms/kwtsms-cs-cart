@@ -321,10 +321,6 @@ msgctxt "Languages::kwtsms.err.ERR004"
 msgid "This kwtSMS account has no API access. Contact kwtSMS support to enable it."
 msgstr "لا يملك حساب kwtSMS هذا صلاحية استخدام API. تواصل مع دعم kwtSMS لتفعيلها."
 
-msgctxt "Languages::kwtsms.err.ERR005"
-msgid "This kwtSMS account is blocked. Contact kwtSMS support."
-msgstr "حساب kwtSMS هذا محظور. تواصل مع دعم kwtSMS."
-
 msgctxt "Languages::kwtsms.err.ERR006"
 msgid "kwtSMS found no valid phone number in this request. Include the country code, for example 96550000000."
 msgstr "لم تجد kwtSMS رقم هاتف صالحا في هذا الطلب. أضف رمز الدولة، مثل 96550000000."
@@ -384,10 +380,6 @@ msgstr "رفضت kwtSMS الرسالة لاشتباهها بأنها غير مر
 msgctxt "Languages::kwtsms.err.ERR033"
 msgid "kwtSMS has no active coverage for this account. Contact kwtSMS support."
 msgstr "لا توجد تغطية فعالة لهذا الحساب في kwtSMS. تواصل مع دعم kwtSMS."
-
-msgctxt "Languages::kwtsms.err.ERR034"
-msgid "kwtSMS blocked this request because the server's IP address looks like a proxy or VPN. Contact kwtSMS support."
-msgstr "حظرت kwtSMS هذا الطلب لأن عنوان IP للخادم يبدو كوكيل أو شبكة VPN. تواصل مع دعم kwtSMS."
 
 msgctxt "Languages::kwtsms.err.ERR035"
 msgid "The daily limit for international SMS is reached. Messages to international numbers fail until the limit resets."
@@ -3620,10 +3612,6 @@ msgstr "يمكن لـ kwtSMS قبول نداءات API من عناوين IP ال
 msgctxt "Languages::kwtsms.help.ip.p2"
 msgid "Ask your host for the server's public outgoing IP, add it in the API settings of your kwtSMS account, then select Retry now on Settings."
 msgstr "اسأل استضافتك عن عنوان IP العام الصادر لخادمك، وأضفه في إعدادات API في حسابك في kwtSMS، ثم اختر إعادة المحاولة الآن في صفحة الإعدادات."
-
-msgctxt "Languages::kwtsms.help.ip.p3"
-msgid "ERR034 means kwtSMS sees your server's address as a proxy or VPN. Ask your host for the server's public outgoing IP. If kwtSMS still blocks it, contact kwtSMS support with that address."
-msgstr "الرمز ERR034 يعني أن kwtSMS يرى عنوان خادمك كوسيط أو شبكة VPN. اسأل استضافتك عن عنوان IP العام الصادر لخادمك. إذا ظل kwtSMS يحجبه فتواصل مع دعم kwtSMS وأرسل له هذا العنوان."
 
 msgctxt "Languages::kwtsms.help.missing.title"
 msgid "Message not received"

@@ -26,6 +26,7 @@ upgrade package. A fresh install uses `kwtsms-1.4.4.zip`.
 - Arabic: test mode, the Sending Queue, the Sender ID types, the API login and the menu names use the same words as the
   kwtSMS account.
 - Sender ID registration time: 5 working days or more.
+- Unused texts removed.
 - Texts you changed yourself stay as they are. No new feature, setting or table.
 
 ## [1.4.3] - 2026-12-16

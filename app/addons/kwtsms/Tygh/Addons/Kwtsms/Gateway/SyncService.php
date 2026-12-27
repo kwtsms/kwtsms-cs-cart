@@ -54,11 +54,8 @@ use Tygh\Addons\Kwtsms\Sms\SmsService;
 
 class SyncService
 {
-    /** A suspended gateway is probed at most this often (PRD 6.1) ... */
+    /** A suspended gateway is probed at most this often (PRD 6.1). */
     public const RETRY_SECONDS = 900;
-
-    /** ... and ERR005 (account blocked) hourly (Appendix A). */
-    public const RETRY_SECONDS_BLOCKED = 3600;
 
     /** One sync a day (PRD 6.11). */
     public const DAY_SECONDS = 86400;
@@ -427,7 +424,7 @@ class SyncService
     // ================================================================== suspension
 
     /**
-     * PRD 6.1: a suspended gateway is probed with /balance/ at most every 15 minutes (ERR005: hourly) or at once on
+     * PRD 6.1: a suspended gateway is probed with /balance/ at most every 15 minutes or at once on
      * "Retry now". An OK answer lifts the suspension; an account-level code keeps it, and SmsService replaces the
      * stored code when it differs; any other answer, or none, keeps it as it is.
      *
@@ -454,7 +451,7 @@ class SyncService
         if ($code === null) {
             return ['state' => 'not_suspended', 'code' => null];
         }
-        $interval = $code === 'ERR005' ? self::RETRY_SECONDS_BLOCKED : self::RETRY_SECONDS;
+        $interval = self::RETRY_SECONDS;
         $probe = $this->state->lastProbe();
         // the attempt stamp is what keeps an UNREACHABLE gateway to one try per cadence: the
         // probe verdict and the balance stamp record answers (and the refresh), the attempt stamp records every try,
@@ -525,7 +522,7 @@ class SyncService
      * The credentials probe (PRD 6.1), at most one every 15 minutes across requests. Ruling R25: SmsService decides
      * and keeps the throttle; a suspension it finds is its own to write.
      *
-     * @return array{verdict: string, ok: bool} verdict is "ok", the error code (ERR003, ERR005, ...) or "failed"
+     * @return array{verdict: string, ok: bool} verdict is "ok", the error code (ERR003, ERR004, ...) or "failed"
      */
     public function probe(string $timeout_context = ''): array
     {

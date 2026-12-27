@@ -172,7 +172,7 @@ class SmsService
     // otp_code joins the per-number bucket of the other non-api sources.
     private const NON_API_SOURCES = ['event', 'manual', 'cron', 'otp', self::SOURCE_CODE];
 
-    private const SUSPEND_CODES = ['ERR001', 'ERR004', 'ERR005', 'ERR024', 'ERR034'];
+    private const SUSPEND_CODES = ['ERR001', 'ERR004', 'ERR024'];
 
     /** the ERR003 probe runs at most once in this many seconds. */
     public const PROBE_SECONDS = 900;
@@ -1547,7 +1547,7 @@ class SmsService
      * @param string $timeout_context web, admin or cli; '' = the context of the current send or request
      * @param bool   $force           True for "Retry now": probe even inside the 15 minutes
      *
-     * @return string "ok", the error code (ERR003, ERR005, ...), or "failed" (no answer, budget used)
+     * @return string "ok", the error code (ERR003, ERR004, ...), or "failed" (no answer, budget used)
      */
     public function probeCredentials(string $timeout_context = '', bool $force = false): string
     {
