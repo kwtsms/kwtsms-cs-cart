@@ -3599,8 +3599,8 @@ msgid "Turn test mode off on Settings when you are ready for real messages. If t
 msgstr "Turn test mode off on Settings when you are ready for real messages. If the Sender ID is still KWT-SMS, you must confirm first."
 
 msgctxt "Languages::kwtsms.help.ip.title"
-msgid "IP restrictions and proxies"
-msgstr "IP restrictions and proxies"
+msgid "IP restrictions"
+msgstr "IP restrictions"
 
 msgctxt "Languages::kwtsms.help.ip.p1"
 msgid "kwtSMS can accept API calls only from the IP addresses you list. If your server's address is not on the list, kwtSMS answers ERR024 and the add-on pauses sending."

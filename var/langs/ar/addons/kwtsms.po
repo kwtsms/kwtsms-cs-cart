@@ -3602,8 +3602,8 @@ msgid "Turn test mode off on Settings when you are ready for real messages. If t
 msgstr "أوقف الإرسال التجريبي من صفحة الإعدادات عندما تكون جاهزا للرسائل الفعلية. إذا كان اسم المرسل لا يزال KWT-SMS فعليك التأكيد أولا."
 
 msgctxt "Languages::kwtsms.help.ip.title"
-msgid "IP restrictions and proxies"
-msgstr "قيود عنوان IP والوسطاء"
+msgid "IP restrictions"
+msgstr "قيود عنوان IP"
 
 msgctxt "Languages::kwtsms.help.ip.p1"
 msgid "kwtSMS can accept API calls only from the IP addresses you list. If your server's address is not on the list, kwtSMS answers ERR024 and the add-on pauses sending."
