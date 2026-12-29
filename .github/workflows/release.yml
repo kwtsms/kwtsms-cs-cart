@@ -63,7 +63,7 @@ jobs:
         run: bash tools/release-notes.sh "$RELEASE" > notes.md
 
       - name: Publish the GitHub Release
-        uses: softprops/action-gh-release@v3
+        uses: softprops/action-gh-release@4b16ca36ffa01f3b44351ceb81325d21f48602d5 # v3.1.1
         with:
           name: kwtSMS for CS-Cart v${{ steps.version.outputs.release }}
           body_path: notes.md
