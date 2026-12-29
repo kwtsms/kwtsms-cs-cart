@@ -15,9 +15,19 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 
 ## [Unreleased]
 
+## [1.4.4] - 2027-01-11
+
+Upgrading from 1.4.3, 1.4.2, 1.4.0, 1.3.0, 1.2.0, 1.1.0 or 1.0.0: download `kwtsms-upgrade-1.4.3-1.4.4.zip` (or the one named
+for your installed version), rename it to `kwtsms.zip`, and upload it in Administration > Upgrade Center > Upload
+upgrade package. A fresh install uses `kwtsms-1.4.4.zip`.
+
 ### Changed
 
-- Arabic: test mode and the Sending Queue use the same words as the kwtSMS account.
+- Arabic: test mode, the Sending Queue, the Sender ID types, the API login and the menu names use the same words as the
+  kwtSMS account.
+- Sender ID registration time: 5 working days or more.
+- Unused texts removed.
+- Texts you changed yourself stay as they are. No new feature, setting or table.
 
 ## [1.4.3] - 2026-12-16
 
@@ -546,7 +556,7 @@ tested the release candidate on CS-Cart Multi-Vendor Plus 4.20.1 (Arabic and Eng
   number), transactional and promotional Sender IDs with their fees and about 5 working days, international sending and
   its fraud risk and daily limit (ERR035), setup step by step, the go-live checklist, SMS switches against the Notify
   boxes, placeholders, what an SMS costs (why one Arabic letter or a long brand name can double it), cron, test mode
-  and the credits it holds, IP restrictions and proxies (ERR024, ERR034), "message not received", what to send support,
+  and the credits it holds, IP restrictions (ERR024), "message not received", what to send support,
   and the kwtSMS links.
 - The Help page shows the exact crontab line of this store, built from its folder and its admin script name; the URL
   mode (POST only, the key in a header, a 504 from a 60-second proxy is not always a failure); and a warning when the

@@ -15,7 +15,7 @@
  *            $state->setBalance(150.0, 1200.0);  $state->balance();
  *                // ['available' => 150.0, 'purchased' => 1200.0, 'synced_at' => 1760000000]
  *            [$ok, $reason] = $state->isConfigured($config);         // [false, 'sender_not_in_list'] ...
- *            $state->suspend('ERR005');  $state->suspendedCode();  $state->resume();
+ *            $state->suspend('ERR004');  $state->suspendedCode();  $state->resume();
  *            $state->recordTransportFailure();  $state->breaker();   // ['failures'=>3,'open_until'=>...,'open'=>true]
  *            Storage keys (PRD 8): kwtsms_balance, kwtsms_senderids, kwtsms_coverage, kwtsms_last_sync,
  *            kwtsms_last_cron, kwtsms_gateway_state (suspension and breaker). kwtsms_api_slot belongs to ApiGuard.
@@ -303,7 +303,7 @@ class GatewayState
     // ------------------------------------------------------------------ suspension
 
     /**
-     * Account-level error code that suspended sending (ERR001, ERR004, ERR005, ERR024, ERR034 or a
+     * Account-level error code that suspended sending (ERR001, ERR004, ERR024 or a
      * confirmed ERR003), or null.
      */
     public function suspendedCode(): ?string

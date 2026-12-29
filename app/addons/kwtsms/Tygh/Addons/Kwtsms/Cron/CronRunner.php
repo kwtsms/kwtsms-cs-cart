@@ -331,7 +331,7 @@ class CronRunner
     }
 
     /**
-     * A suspended gateway is probed first (throttled inside SyncService: 15 min, ERR005 hourly), so the rows wait
+     * A suspended gateway is probed first (throttled inside SyncService: 15 min), so the rows wait
      * no longer than they must; then SmsService::drainDue() sends the due rows, oldest first, within what is left of
      * the time budget. This job never reads outbox rows itself: SmsService re-reads each row when it claims it.
      *
